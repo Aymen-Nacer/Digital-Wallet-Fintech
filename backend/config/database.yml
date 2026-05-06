@@ -1,0 +1,20 @@
+default: &default
+  adapter: postgresql
+  encoding: unicode
+  pool: <%= ENV.fetch("RAILS_MAX_THREADS") { 5 } %>
+  host: <%= ENV.fetch("DB_HOST") { "localhost" } %>
+  port: <%= ENV.fetch("DB_PORT") { 5432 } %>
+  username: <%= ENV.fetch("DB_USERNAME") { "wallet_user" } %>
+  password: <%= ENV.fetch("DB_PASSWORD") { "wallet_pass" } %>
+
+development:
+  <<: *default
+  database: digital_wallet
+
+test:
+  <<: *default
+  database: digital_wallet_test
+
+production:
+  <<: *default
+  database: digital_wallet

@@ -1,0 +1,1 @@
+class ResourceNotFoundException < StandardError; end

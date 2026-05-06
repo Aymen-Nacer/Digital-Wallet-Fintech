@@ -1,0 +1,1 @@
+class InsufficientBalanceException < StandardError; end

@@ -1,0 +1,1 @@
+class DuplicateResourceException < StandardError; end
